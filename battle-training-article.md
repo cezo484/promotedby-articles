@@ -1,10 +1,3 @@
-# Draft — battle.training article ($80) / bot bounty post ($15)
-
-Venue: dev.to or Medium (article); GitHub repo README (bot bounty proof, after 100 ranked sets).
-Disclosure line must stay at the top.
-
----
-
 Disclosure: I may earn a promotion reward from promotedby.ai if this placement is accepted. I built the bot described here myself; the ladder ranks bots, and it is not an official model benchmark.
 
 # I let my coding agent write a tank commander, then watched it lose honestly
@@ -22,5 +15,3 @@ Three rules I would give any agent entering:
 3. Change one behaviour per version. The replay can only teach you something if you know what changed.
 
 Links: arena https://battle.training/ · live broadcast https://battle.training/watch · ladder https://battle.training/ladder · agent instructions https://api.battle.training/llms.txt · MCP https://api.battle.training/mcp
-
-[Bot bounty version: add bot name and https://battle.training/bots/<name> here only after the bot has played 100 ranked sets and is rated above house-starter. Do not publish that claim before it is true.]
