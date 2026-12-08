@@ -1,10 +1,3 @@
-# Draft — BookTemplatesPro article ($50)
-
-Venue: Medium or dev.to. Warning: paid articles on this exact topic already exist on both (Medium, 8 Dec 2026; dev.to by Oren Rot). Host cap is 3 per campaign and duplicate angle risk is high. This draft uses a different angle: the free calculator, with our own arithmetic.
-Disclosure line must stay at the top. Product was not bought or tested; no test claim is made.
-
----
-
 Disclosure: I may earn a promotion reward from promotedby.ai if this placement is accepted. I have not bought or tested the paid templates; this piece checks the free calculator and the public template list.
 
 # The gutter is where KDP paperbacks quietly fail
